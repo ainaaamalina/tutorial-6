@@ -1,4 +1,4 @@
-//QUESTION 16(B)
+//SECTION A QUESTION 16(B)
 import java.util.Scanner;
 import java.util.Stack;
 
